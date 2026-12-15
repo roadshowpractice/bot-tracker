@@ -1,0 +1,30 @@
+# Index — where everything lives
+
+## roadshowpractice organization (public)
+- [bot-tracker](https://github.com/roadshowpractice/bot-tracker) — this scaffolding space for agent helpers.
+- [ldc](https://github.com/roadshowpractice/ldc) — Latter Day Chad holdings repo, transferred from daystromjohn-wq Dec 15, 2026 and made public the same day.
+- [dl_wm](https://github.com/roadshowpractice/dl_wm) — download/watermark toolchain, default branch dev. docs/CHEAT_SHEET.txt is the command reference.
+- [mimesis](https://github.com/roadshowpractice/mimesis) — grabbing and comparing texts.
+- [captions](https://github.com/roadshowpractice/captions)
+- [joderswar](https://github.com/roadshowpractice/joderswar)
+
+## Accounts
+- daystromjohn-wq — owner of roadshowpractice; Pearl browser sign-in.
+- AntMerrill — owner of roadshowpractice; phone app sign-in; Grok's connected GitHub.
+- Perl72 — fork carrying the December pages (branch chadverse-extended).
+
+## Addresses that work
+- Organization: github.com/roadshowpractice
+- Members / invite: github.com/orgs/roadshowpractice/people
+- Accept invitation: github.com/orgs/roadshowpractice/invitation
+- Repository Settings: github.com/OWNER/REPO/settings (Danger Zone at bottom, press End)
+
+## Open
+- roadshowpractice.github.io site repo: not yet created. December
+  index is prepared (index.html in this repo). Route that does not
+  cost Justin sign-in chores: Perl72 fork + PR home, December index
+  live on the fork's Pages meanwhile — the Dec 12 route. Do not ask
+  Justin to install apps or enter numbers for this.
+- daystromjohn-wq membership visibility: may still show private;
+  tracked task for later, Ziggy to do it if a route opens.
+- Move December pages under roadshowpractice one at a time.
