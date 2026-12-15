@@ -46,3 +46,45 @@ election fight: you don't talk to bots.
 Short, to the humans, with the record attached: what the account is,
 what the incidence shows, link to the bot-tracker folder. No debate
 with the robot, no quote-tweet on its terms, no air.
+
+## The Brazilian document
+Found Dec 15, 2026: *Mini-Manual of Informational Insurgency (or
+Janonism)*, growing out of Exército do Lula and André Janones's
+mobilizing in Brazil's 2026 elections, with Comunicação Combate.
+English text at e-flux: https://www.e-flux.com/notes/6783579/mini-manual-of-informational-insurgency
+Caveat kept: pseudonymous supporter document, not an official
+campaign publication; treat it as their account of the tactics.
+
+What matches our containment, in their words' neighborhood:
+- Algorithms distribute visibility with positive/negative engagement
+  largely undifferentiated; denunciation and ridicule can feed the
+  forces they oppose. (Manual, introduction.)
+- Tactic 2, never engage with the opposing side: do not reply,
+  insult, or mock; scroll past quickly; interaction only feeds them.
+- Tactic 1, hype up your own side instead: allied content gets the
+  likes, reposts, saves, and full watches.
+- Tactic 3, keep watch: patrol hashtags, topics, fronts under threat.
+- Tactic 4, centralize: same hashtags/images, convergence as a wave,
+  a recognizable vector instead of scattered initiatives.
+- Tactic 5, the influence of the face: ordinary people showing up on
+  personal accounts; familiar faces politicize everyday relationships.
+- Tactic 8, mirroring: answer a post with another post, reversed,
+  never with comments under theirs.
+
+Where we differ, on purpose: they flood with AI material and
+anything goes (tactics 7 and 11); we capture, watermark, and prove
+incidence/provenance. Their brute force is volume; ours is record.
+
+Related Brazilian precedent: Sleeping Giants Brasil (2020),
+demonetization — instead of confronting misinformation head-on,
+persuade advertisers to remove ads from outlets spreading it.
+Analyzed in Gomes Ribeiro et al., arXiv:2105.07523: 83.85% of 192
+targeted companies responded positively, May–September 2020.
+Starve the revenue, don't feed the content.
+
+## Never say its name
+Justin, Dec 15, 2026: we don't ever say the name of the one at the
+center of the Holland object. Use unflattering appositives instead —
+Boner, Hoder. Never say its name. (Evidence files keep handles and
+shortcodes as identifiers; the name is not spoken or written as a
+person's name in our voice.)
