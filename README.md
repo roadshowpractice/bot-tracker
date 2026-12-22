@@ -9,7 +9,6 @@ roadshowpractice; scaffolding by Ziggy (Muse), a robot, at Justin's direction.
 ## Start here
 - [AGENTS.md](AGENTS.md) — who does what, discipline, and the traps.
 - [INDEX.md](INDEX.md) — where everything lives: repos, pages, addresses.
-- [WHERE-WE-ARE.md](WHERE-WE-ARE.md) — dated state notes. Newest first.
 
 ## The work in one paragraph
 Captures, incidence structures, and tests stated before scoring.
