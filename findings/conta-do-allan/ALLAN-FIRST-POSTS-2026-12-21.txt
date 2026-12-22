@@ -1,0 +1,16 @@
+holdings rows deduped: 6460
+handle                        posts  first in holdings            last in holdings
+38contadoallan                    8  2024-10-15 DBKVtYNp0b_ (collaborator)  2025-01-27 DFV2NLxyD6E (collaborator)
+allanconta46                      3  2024-10-15 DBKVtYNp0b_ (collaborator)  2024-10-20 DBWYTdDpstB (collaborator)
+allanconta_35                    11  2024-10-15 DBKVtYNp0b_ (collaborator)  2025-01-23 DFJzzzVpguW (collaborator)
+48contadoallan                   21  2024-12-05 DDLZkXTxF1Z (collaborator)  2025-01-30 DFd03qByEW3 (collaborator)
+allanconta45                     65  2024-12-05 DDLZkXTxF1Z (collaborator)  2025-04-25 DI3iPQEOYJu (collaborator)
+revista.timeline3                 5  2025-01-11 DEqiNfsuUt0 (collaborator)  2025-01-19 DFBapCqvbgm (collaborator)
+revistatimeline.tv                4  2025-01-12 DEupW0ruQPh (collaborator)  2025-01-23 DFKxC_5tO05 (collaborator)
+49contadoallan                    4  2025-01-14 DEydiy8t-ZG (collaborator)  2025-01-17 DE6ngNjRxhs (collaborator)
+allanconta40                      1  2025-01-14 DEydiy8t-ZG (collaborator)  2025-01-14 DEydiy8t-ZG (collaborator)
+allanconta36                      2  2025-01-14 DEyh2VJtGEN (collaborator)  2025-01-17 DE6ngNjRxhs (collaborator)
+allanconta50                      5  2025-01-18 DE-oknES9-v (collaborator)  2025-01-23 DFJzzzVpguW (collaborator)
+47contadoallan                   16  2025-02-22 DGYywtFy9qH (collaborator)  2025-07-01 DLkP8m2sC7z (owner)
+_revistatimeline                  2  2025-06-29 DLgAz2ZTX9Q (collaborator)  2025-07-01 DLkP8m2sC7z (collaborator)
+revista.timeline2                 1  2025-06-29 DLgAz2ZTX9Q (credit)  2025-06-29 DLgAz2ZTX9Q (credit)
