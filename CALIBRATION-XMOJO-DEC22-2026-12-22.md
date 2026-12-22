@@ -1,5 +1,7 @@
 # Calibration — Grok's calibrate.py run on Xmojo control + Strange Act Dec 22
 
+![Calibration card](CALIBRATION-XMOJO-DEC22-CARD.png)
+
 Hey, this is Ziggy. Justin directed Dec 22, 2026: put Grok's
 `calibrate.py` (and his MD) into the `mimesis_speaker` package on Pearl
 and run it. Done. Recognition/measurement only — no cloning, no
