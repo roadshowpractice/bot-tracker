@@ -1,0 +1,154 @@
+{
+ "xmojo_xpcwX-84EP0": {
+  "folder": "mimesis_speaker_xpcwX-84EP0_2026-12-22",
+  "cluster_sizes_top": [
+   [
+    4,
+    343
+   ],
+   [
+    5,
+    266
+   ],
+   [
+    2,
+    87
+   ],
+   [
+    1,
+    8
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    11,
+    3
+   ]
+  ],
+  "voices": {
+   "Joe_present": {
+    "n_clips": 343,
+    "n_clips_with_pitch": 343,
+    "f0_median_hz": 135.5,
+    "f0_mean_hz": 140.7,
+    "f0_p10_hz": 114.2,
+    "f0_p25_hz": 124.1,
+    "f0_p75_hz": 151.8,
+    "f0_p90_hz": 175.7,
+    "voiced_frame_fraction": 0.556,
+    "spectral_centroid_median_hz": 1370.3,
+    "f0_median_note": "C#3",
+    "iqr_semitones": 3.49,
+    "p10_p90_semitones": 7.46
+   },
+   "Derek_present": {
+    "n_clips": 266,
+    "n_clips_with_pitch": 266,
+    "f0_median_hz": 163.9,
+    "f0_mean_hz": 167.5,
+    "f0_p10_hz": 136.9,
+    "f0_p25_hz": 148.0,
+    "f0_p75_hz": 183.2,
+    "f0_p90_hz": 208.2,
+    "voiced_frame_fraction": 0.785,
+    "spectral_centroid_median_hz": 1450.5,
+    "f0_median_note": "E3",
+    "iqr_semitones": 3.69,
+    "p10_p90_semitones": 7.26
+   },
+   "Dan_excerpted": {
+    "n_clips": 87,
+    "n_clips_with_pitch": 87,
+    "f0_median_hz": 116.5,
+    "f0_mean_hz": 119.8,
+    "f0_p10_hz": 103.7,
+    "f0_p25_hz": 107.5,
+    "f0_p75_hz": 127.0,
+    "f0_p90_hz": 140.5,
+    "voiced_frame_fraction": 0.524,
+    "spectral_centroid_median_hz": 960.5,
+    "f0_median_note": "A#2",
+    "iqr_semitones": 2.89,
+    "p10_p90_semitones": 5.26
+   }
+  }
+ },
+ "strange_act_dec22_AgNd5Qb1noE": {
+  "folder": "mimesis_speaker_AgNd5Qb1noE_2026-12-22",
+  "cluster_sizes_top": [
+   [
+    2,
+    328
+   ],
+   [
+    1,
+    124
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    10,
+    1
+   ]
+  ],
+  "voices": {
+   "voice_01": {
+    "n_clips": 328,
+    "n_clips_with_pitch": 328,
+    "f0_median_hz": 138.9,
+    "f0_mean_hz": 147.3,
+    "f0_p10_hz": 115.3,
+    "f0_p25_hz": 126.9,
+    "f0_p75_hz": 150.0,
+    "f0_p90_hz": 215.8,
+    "voiced_frame_fraction": 0.227,
+    "spectral_centroid_median_hz": 913.8,
+    "f0_median_note": "C#3",
+    "iqr_semitones": 2.9,
+    "p10_p90_semitones": 10.85
+   },
+   "voice_02": {
+    "n_clips": 124,
+    "n_clips_with_pitch": 124,
+    "f0_median_hz": 127.0,
+    "f0_mean_hz": 131.3,
+    "f0_p10_hz": 109.3,
+    "f0_p25_hz": 115.0,
+    "f0_p75_hz": 138.6,
+    "f0_p90_hz": 158.6,
+    "voiced_frame_fraction": 0.491,
+    "spectral_centroid_median_hz": 987.7,
+    "f0_median_note": "B2",
+    "iqr_semitones": 3.23,
+    "p10_p90_semitones": 6.45
+   },
+   "voice_03": {
+    "n_clips": 6,
+    "n_clips_with_pitch": 6,
+    "f0_median_hz": 143.2,
+    "f0_mean_hz": 144.0,
+    "f0_p10_hz": 130.3,
+    "f0_p25_hz": 135.7,
+    "f0_p75_hz": 147.0,
+    "f0_p90_hz": 158.5,
+    "voiced_frame_fraction": 0.439,
+    "spectral_centroid_median_hz": 1101.6,
+    "f0_median_note": "D3",
+    "iqr_semitones": 1.38,
+    "p10_p90_semitones": 3.39
+   }
+  }
+ }
+}
