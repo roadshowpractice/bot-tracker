@@ -8,6 +8,11 @@
 - [captions](https://github.com/roadshowpractice/captions)
 - [joderswar](https://github.com/roadshowpractice/joderswar)
 
+## Conta do Allan (Dec 19-21, 2026)
+- findings/conta-do-allan/ — everything: briefs, census script, human EN + PT-BR, machine version, 4 cards, X rollouts, Bronzina-48 archive, CONTA-DO-ALLAN-EVERYTHING-2026-12-21.pdf.
+- Live: roadshowpractice.github.io/conta-do-allan.html · conta-do-allan-pt.html · bronzina-48.html
+- Justin designation 2026-12-19: "it sure looks like a Holland group for me."
+
 ## Accounts
 - daystromjohn-wq — owner of roadshowpractice; Pearl browser sign-in.
 - AntMerrill — owner of roadshowpractice; phone app sign-in; Grok's connected GitHub.

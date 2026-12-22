@@ -1,0 +1,31 @@
+REFRESH INSTAGRAM COOKIE — haddamgoel capture login
+    Why: live Conta do Allan checks captured 0 posts for every variant,
+    and a control check on latterdaychad also captured 0.
+    The cookie/viewpoint is dead, not the accounts.
+    A failed capture is a failed capture, not a finding.
+
+### STEP 1 — Sign in first, in Chrome
+    Open Chrome on Pearl and go to instagram.com.
+    Make sure you are signed in as haddamgoel.
+    If Instagram asks you to sign in, sign in as haddamgoel.
+    Do not sign in as any other account for this.
+
+### STEP 2 — Close Chrome completely
+    Close every Chrome window.
+    Chrome must be fully closed so cookies flush to disk before export.
+    If Chrome is still running, the export reads stale cookies.
+
+### STEP 3 — Run the export in your terminal
+cd ~/repos/dl_wm && ~/micromamba/envs/dl_wm/bin/python bin/export_browser_cookies.py instagram.com conf/instagram.cookies.haddamgoel.txt "/home/perl/.config/google-chrome/Profile 1"
+    Good result: it prints cookie names/counts and exits without error.
+    Bad result: an error about the profile path or locked database.
+    If bad, stop and tell Ziggy exactly what it printed.
+    Profile 1 is the profile whose Cookies file changed at 17:03 today.
+
+### STEP 4 — Check the cookie file (names only, no values)
+cd ~/repos/dl_wm && ~/micromamba/envs/dl_wm/bin/python bin/check_cookie_file.py conf/instagram.cookies.haddamgoel.txt
+    Good result: sessionid and ds_user_id listed with future expiry dates.
+
+### STEP 5 — Tell Ziggy "cookie refreshed"
+    Ziggy reruns the Conta do Allan live queue and the latterdaychad
+    control. If the control captures posts, the viewpoint is back.

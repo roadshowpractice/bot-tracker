@@ -1,0 +1,39 @@
+CONTA DO ALLAN — X ROLLOUT
+Prepared 2026-12-19. Justin posts himself. Nothing posted yet.
+Page live: https://roadshowpractice.github.io/conta-do-allan.html
+Post 3 with link appended counts 212 + 1 + 23 (X link length) = 236 chars. Fits.
+
+WHERE THE FILES LIVE
+Pearl Desktop (~/Desktop/):
+  CONTA-DO-ALLAN-CARD-1-TWO-IN-ONE-POST.png
+  CONTA-DO-ALLAN-CARD-2-THE-FAMILY.png
+  CONTA-DO-ALLAN-CARD-3-POLICE-RECORD.png
+  CONTA-DO-ALLAN-HUMAN-EN.md
+  CONTA-DO-ALLAN-MACHINE.md
+  CONTA-DO-ALLAN-BRIEF-FOR-NEW-ROBOT.md
+  CONTA-DO-ALLAN-COUNTERPART-BRIEF.md
+  CONTA-DO-ALLAN-CENSUS.py
+  CONTA-DO-ALLAN-LIVE-2026-12-19.md  (failed capture, marked failed)
+Pearl Downloads:
+  M4-Allan-dos-Santos.md       (counterpart draft, 16:35)
+  M4-Allan-dos-Santos (1).md   (counterpart answer, 17:32)
+Ziggy workspace copies: workspace/conta-do-allan/
+
+POST 1 of 3 — attach CARD-1 — 217 chars
+Two Allans in one post. 22 Feb 2025: @allanconta45 and @47contadoallan, both collaborators on the same Instagram publication. A rename cannot appear next to itself. A replacement does not overlap. These coexisted. 1/3
+
+Alt text: Card titled Two Allans in one post. 22 Feb 2025, post DGYywtFy9qH: @allanconta45 and @47contadoallan, both collaborators, one post. Not a rename: a rename cannot appear next to itself, a replacement does not overlap, these coexisted. 45 and 47 together 22 times in holdings.
+
+POST 2 of 3 — attach CARD-2 — 188 chars
+Not a pair. A family. Numbered variants 33-53, the number wandering around the name. 3,213 archived posts touch the family. Boner owns 0 of them. Guest in this house, not the landlord. 2/3
+
+Alt text: Card titled Not a pair, a family. Numbered variants 33 to 53. 3,213 family-touching posts. _revistatimeline owns 448, allanconta45 owns 415, revistatimeline.tv owns 246, Boner owns 0.
+
+POST 3 of 3 — attach CARD-3 — 212 chars
+Brazil's Federal Police wrote it down: STF Inquiry 4,970 names @allanconta44, @allanconta45 and @47contadoallan, created after earlier profiles were blocked. Kill one account, the next number is already warm. 3/3 https://roadshowpractice.github.io/conta-do-allan.html
+
+Alt text: Card titled The police wrote it down. Brazil Federal Police, STF Inquiry 4,970, 20 Aug 2025: new profiles created to republish court-blocked content, naming @allanconta44, @allanconta45 and @47contadoallan, created and used after earlier profiles were blocked.
+
+ORDER
+Post 1, then reply to it with post 2, then reply with post 3. One thread.
+Containment: replies address humans; do not engage bots; no repost without watermark.

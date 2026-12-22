@@ -1,0 +1,28 @@
+SHA-256 cac7aca22ceb772d36a392d230d6e1e8e598dc08af90d8e3d1e1d8b2a4e3369e
+minimum posts 1 classes by size {1: 232, 2: 22, 3: 2} order 150994944
+minimum posts 2 classes by size {1: 125, 2: 1, 3: 1} order 12
+['48contadoallan', 'luis.lacombe', 'maxcardosobr'] ['DExZXtfxJws', 'DExik_CxhEr', 'DExw-Pdy8YS']
+['adrian.knebelsberger', 'fer_maya10'] ['DV2ACCtDS-b']
+['alvaro_chipanaorozco', 'diegobuendiajaimes_oficial'] ['C-8ZuLsOSTX']
+['andresrosg', 'nadiajmarquez'] ['DIhShsfOKXw']
+['astridmaciasfr', 'michellemarrades'] ['DUpFc6Njiyw']
+['bastionurbano', 'derechafest'] ['DQDHcvxgXi9']
+['ericharris.ar', 'joaquin.hussein'] ['DQkOFu1khug']
+['erick.rivemora', 'luderecha'] ['Db_WXh0B69K']
+['estudiobend', 'leo.fashionphoto'] ['C2zzC4Luk5A']
+['fabriciooliveirabc', 'guilhermecardosobc'] ['DTEYr9Aj53B']
+['fena_ortiz', 'lamanoinvisible2025'] ['DS5vDBJkhTy']
+['fernandatejob', 'javi.toro.i'] ['DRHcupNDpqX']
+['gabrielzanon.sc', 'ingo.camara'] ['DRqONxbDw2s']
+['gabynemeok', 'joha_libertaria'] ['DdSooK4NJ74']
+['giovannaffacchini', 'pabloramiresr'] ['DTEEBfGDj_-']
+['jean_carlo_portillo', 'votocatolicousa'] ['DeaNv09BYq_']
+['karinaraiz_', 'realmichaelsolakiewicz'] ['DegyIbYhojL']
+['lalibertadavanza.tuc.oficial', 'lisandrocat'] ['DJXmS3gNhmq', 'DJc6xSOt3Lc']
+['lavirgendelaalegria', 'quintanajosepmaria'] ['DO4LUEaCsii']
+['lexusbarigui', 'lucasmalmeida_', 'prodz.co'] ['C9Fum9kpMh6']
+['marchaporlavidaargentina', 'valoresprovida'] ['Db9fyzyhu2X']
+['maximagutierrez_', 'pibeslibertarios'] ['DGT-1VJOUdh']
+['okeanyachts', 'yachtmax'] ['DIT0tCaR-eG']
+['tbfrescue', 'timballardfoundationecuador'] ['DY8pKXqN1zq']
+Trio survives separate credit labels.

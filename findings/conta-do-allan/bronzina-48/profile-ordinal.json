@@ -1,0 +1,19 @@
+{
+  "handle": "48contadoallan",
+  "profile_url": "https://www.instagram.com/48contadoallan/",
+  "observation_date": "2026-12-19",
+  "source": "Bronzina-48.md (reported profile observation)",
+  "observed_profile_text": [
+    "Allan dos Santos | Jornalista",
+    "48ª conta"
+  ],
+  "ordinal_text": "48ª conta",
+  "ordinal_indicator": "ª",
+  "unicode": "U+00AA",
+  "unicode_name": "FEMININE ORDINAL INDICATOR",
+  "utf8_hex": "C2 AA",
+  "language": "pt-BR",
+  "english_translation": "48th account",
+  "interpretation": "The profile explicitly claims the ordinal 48th account. The observed wording is distinct from the handle, and does not verify 47 predecessor accounts or chronology.",
+  "verification_status": "Reported in the dated research note; profile not independently recaptured for this release."
+}
