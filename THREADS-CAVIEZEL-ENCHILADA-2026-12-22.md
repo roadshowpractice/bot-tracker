@@ -28,4 +28,4 @@ Assembled from pieces, not one real visit: a Ghost Soldier theater clip (audio s
 ## WHERE
 - Pearl Caviezel Vault: ~/repos/dl_wm/outputs/caviezel_vault/threads-jimcaviezel_land-Dfp0kRJoEZM/ (mp4, watermarked, SRT/TXT/whisper.json, manifest, stills/, this MD, card, helper)
 - Bot-tracker: this MD + card + grab_threads_video.py at repo root.
-- Nothing published to a public page.
+- Outward page (Dec 22, 2026, Justin's word, done as Pearl): https://roadshowpractice.github.io/threads-caviezel-collage.html — "Zero A.D. vs. Avengers, a fanpage collage, taken apart", indexed first entry same pass, site commit 0f078c3, verified 200 (page, card, both watermarked stills). Human-readable: identification table, splice timeline bar to scale, watermarked still pair (25s garbled handle / 35.5s collage), date check Nov 12 vs Dec 11 vs 2004, verdict assembled-from-pieces, underlying clip authenticity not established.
