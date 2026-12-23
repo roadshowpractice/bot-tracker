@@ -1,0 +1,4025 @@
+{
+ "generated_utc": "2026-12-23T18:58:38.789203+00:00",
+ "endof": {
+  "label": "END OF 28",
+  "n_records": 28,
+  "n_grabbed": 28,
+  "failed": [],
+  "empty_descriptions": [],
+  "desc_chars": {
+   "min": 517,
+   "median": 674.5,
+   "max": 1775
+  },
+  "desc_words_normalized": {
+   "min": 61,
+   "median": 85.0,
+   "max": 251,
+   "mean": 94.2
+  },
+  "body_words_normalized": {
+   "min": 8,
+   "median": 26.5,
+   "max": 49,
+   "mean": 27.6
+  },
+  "total_tokens": 2638,
+  "unique_tokens": 527,
+  "body_total_tokens": 774,
+  "body_unique_tokens": 365,
+  "top_unigrams_count": [
+   {
+    "word": "the",
+    "count": 91,
+    "docs": 28
+   },
+   {
+    "word": "a",
+    "count": 87,
+    "docs": 28
+   },
+   {
+    "word": "to",
+    "count": 67,
+    "docs": 28
+   },
+   {
+    "word": "and",
+    "count": 65,
+    "docs": 28
+   },
+   {
+    "word": "from",
+    "count": 60,
+    "docs": 28
+   },
+   {
+    "word": "make",
+    "count": 59,
+    "docs": 28
+   },
+   {
+    "word": "news",
+    "count": 57,
+    "docs": 28
+   },
+   {
+    "word": "for",
+    "count": 50,
+    "docs": 28
+   },
+   {
+    "word": "of",
+    "count": 46,
+    "docs": 28
+   },
+   {
+    "word": "my",
+    "count": 38,
+    "docs": 28
+   },
+   {
+    "word": "this",
+    "count": 37,
+    "docs": 28
+   },
+   {
+    "word": "you",
+    "count": 34,
+    "docs": 28
+   },
+   {
+    "word": "get",
+    "count": 31,
+    "docs": 28
+   },
+   {
+    "word": "everything",
+    "count": 30,
+    "docs": 28
+   },
+   {
+    "word": "used",
+    "count": 30,
+    "docs": 28
+   },
+   {
+    "word": "purchase",
+    "count": 30,
+    "docs": 28
+   },
+   {
+    "word": "report",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "purposes",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "need",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "great",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "any",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "journalistic",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "includes",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "footage",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "commentary",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "criticism",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "analysis",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "music",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "epidemic",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "sound",
+    "count": 28,
+    "docs": 28
+   }
+  ],
+  "top_unigrams_df": [
+   {
+    "word": "the",
+    "docs": 28,
+    "count": 91
+   },
+   {
+    "word": "a",
+    "docs": 28,
+    "count": 87
+   },
+   {
+    "word": "to",
+    "docs": 28,
+    "count": 67
+   },
+   {
+    "word": "and",
+    "docs": 28,
+    "count": 65
+   },
+   {
+    "word": "from",
+    "docs": 28,
+    "count": 60
+   },
+   {
+    "word": "make",
+    "docs": 28,
+    "count": 59
+   },
+   {
+    "word": "news",
+    "docs": 28,
+    "count": 57
+   },
+   {
+    "word": "for",
+    "docs": 28,
+    "count": 50
+   },
+   {
+    "word": "of",
+    "docs": 28,
+    "count": 46
+   },
+   {
+    "word": "my",
+    "docs": 28,
+    "count": 38
+   },
+   {
+    "word": "this",
+    "docs": 28,
+    "count": 37
+   },
+   {
+    "word": "you",
+    "docs": 28,
+    "count": 34
+   },
+   {
+    "word": "get",
+    "docs": 28,
+    "count": 31
+   },
+   {
+    "word": "purchase",
+    "docs": 28,
+    "count": 30
+   },
+   {
+    "word": "everything",
+    "docs": 28,
+    "count": 30
+   },
+   {
+    "word": "used",
+    "docs": 28,
+    "count": 30
+   },
+   {
+    "word": "any",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "report",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "need",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "great",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "purposes",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "commentary",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "music",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "video",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "mic",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "channel",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "epidemic",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "if",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "sound",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "criticism",
+    "docs": 28,
+    "count": 28
+   }
+  ],
+  "top_body_content_words_df": [
+   {
+    "word": "president",
+    "docs": 9,
+    "count": 13
+   },
+   {
+    "word": "iran",
+    "docs": 9,
+    "count": 9
+   },
+   {
+    "word": "trump",
+    "docs": 7,
+    "count": 7
+   },
+   {
+    "word": "military",
+    "docs": 6,
+    "count": 7
+   },
+   {
+    "word": "united",
+    "docs": 5,
+    "count": 5
+   },
+   {
+    "word": "country",
+    "docs": 5,
+    "count": 5
+   },
+   {
+    "word": "which",
+    "docs": 4,
+    "count": 5
+   },
+   {
+    "word": "government",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "states",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "border",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "just",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "situation",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "conflict",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "deal",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "all",
+    "docs": 3,
+    "count": 4
+   },
+   {
+    "word": "haiti",
+    "docs": 3,
+    "count": 4
+   },
+   {
+    "word": "cartels",
+    "docs": 3,
+    "count": 4
+   },
+   {
+    "word": "operation",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "blockade",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "out",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "expected",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "nobody",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "many",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "happen",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "new",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "set",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "looks",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "iran's",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "middle",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "east",
+    "docs": 3,
+    "count": 3
+   }
+  ],
+  "ngrams": {
+   "2": [
+    {
+     "phrase": "to make",
+     "docs": 28,
+     "count": 31
+    },
+    {
+     "phrase": "used to",
+     "docs": 28,
+     "count": 30
+    },
+    {
+     "phrase": "from the",
+     "docs": 28,
+     "count": 29
+    },
+    {
+     "phrase": "make a",
+     "docs": 28,
+     "count": 29
+    },
+    {
+     "phrase": "a purchase",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news",
+     "docs": 28,
+     "count": 28
+    }
+   ],
+   "3": [
+    {
+     "phrase": "a purchase from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic lens",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "link above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "make a purchase",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "make this video",
+     "docs": 28,
+     "count": 28
+    }
+   ],
+   "4": [
+    {
+     "phrase": "a purchase from any",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate commission",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel earns",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything used",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of commentary",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if you",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage for",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes news",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "link above my channel",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "make a purchase from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "music get epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "my channel earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "need music get epidemic",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "news footage for purposes",
+     "docs": 28,
+     "count": 28
+    }
+   ]
+  },
+  "body_ngrams": {
+   "3": [
+    {
+     "phrase": "a deal that",
+     "docs": 3,
+     "count": 3
+    },
+    {
+     "phrase": "the middle east",
+     "docs": 3,
+     "count": 3
+    },
+    {
+     "phrase": "and president xi",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "blitz blue steel",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "historic meeting with",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "in a way",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "in the middle",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "iran has entered",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "iran is escalating",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "it looks like",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "looks like the",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "meeting with president",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "president putin and",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "president trump says",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "putin and president",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "the trump administration",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "the united states",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "those wishing to",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "trump says he",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "with iran is",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "with president putin",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "<num> million in",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> troops deployed",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a complete scam",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a compound has",
+     "docs": 1,
+     "count": 1
+    }
+   ],
+   "4": [
+    {
+     "phrase": "historic meeting with president",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "in the middle east",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "it looks like the",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "meeting with president putin",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "president putin and president",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "president trump says he",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "putin and president xi",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "with iran is escalating",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "with president putin and",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "<num> million in aid",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> troops deployed to",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a complete scam <num>",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a compound has the",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a deadline for a",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a deal that doesn't",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a deal that has",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a deal that looks",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a deal with the",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a historic meeting with",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a major blow to",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a new phase as",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a new strategic partnership",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a public safety nightmare",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a real crisis on",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a recent joint united",
+     "docs": 1,
+     "count": 1
+    }
+   ]
+  },
+  "slot_ngrams": {
+   "3": [
+    {
+     "phrase": "a purchase from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic lens",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "link above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "make a purchase",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "make this video",
+     "docs": 28,
+     "count": 28
+    }
+   ],
+   "4": [
+    {
+     "phrase": "a purchase from any",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate commission",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel earns",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything used",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of commentary",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if you",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage for",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes news",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "link above my channel",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "make a purchase from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "music get epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "my channel earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "need music get epidemic",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "news footage for purposes",
+     "docs": 28,
+     "count": 28
+    }
+   ]
+  },
+  "repeated_lines": [
+   {
+    "line": "[Mic] https://amzn.to/3ptHhz3",
+    "docs": 28
+   },
+   {
+    "line": "[Lens] https://amzn.to/3MZGmmF",
+    "docs": 28
+   },
+   {
+    "line": "Need Music? Get Epidemic Sound: https://www.epidemicsound.com/referral/18oofi",
+    "docs": 28
+   },
+   {
+    "line": "Journalistic report. Includes news footage for purposes of commentary, criticism and analysis.",
+    "docs": 28
+   },
+   {
+    "line": "Great news! If you make a purchase from any link above, my channel earns a small affiliate commission from the site.",
+    "docs": 28
+   },
+   {
+    "line": "**Everything used to make this video**",
+    "docs": 28
+   },
+   {
+    "line": "[Camera] https://amzn.to/3VBWywO",
+    "docs": 19
+   },
+   {
+    "line": "[Full Size Tripod] https://amzn.to/3cp2sty",
+    "docs": 9
+   },
+   {
+    "line": "[My Camera] https://amzn.to/3VBWywO",
+    "docs": 9
+   },
+   {
+    "line": "[Lights] https://amzn.to/3izy3ic",
+    "docs": 9
+   },
+   {
+    "line": "[Backpack] https://amzn.to/45pHoP1",
+    "docs": 9
+   },
+   {
+    "line": "Go visit http://keet.io/CashJordan. Download it free and invite the one person you talk to most.",
+    "docs": 4
+   },
+   {
+    "line": "Claim $10 in US Stablecoin (USA₮) free and send your first tip with Rumble Wallet. Use code CashJordan10 at signup: https://wallet.rumble.com/cashjordan",
+    "docs": 2
+   },
+   {
+    "line": "This is a paid advertisement for Rumble Wallet. Rumble is compensating me for this ad.",
+    "docs": 2
+   },
+   {
+    "line": "Promotional funds may only be used to tip creators on Rumble and cannot be withdrawn, transferred, or cashed out. Void where prohibited. No purchase necessary. Offer available to US residents only. Offer not available in New York State. Must be 18+. Offer is available for a limited time and for the first 500 wallets activated and funded. Restrictions apply. Details and full official rules available at http://rumble.com/promoofficialrules.",
+    "docs": 2
+   },
+   {
+    "line": "Build credit fast and get your first month for just a dollar at http://getkikoff.com/cash today. Thanks to Kikoff for sponsoring us!",
+    "docs": 2
+   },
+   {
+    "line": "Blitz - Blue Steel",
+    "docs": 2
+   },
+   {
+    "line": "Buzzer - Cushy",
+    "docs": 2
+   }
+  ],
+  "hashtags": [],
+  "docs_with_boilerplate": 28,
+  "skeleton": {
+   ">=25% (docs>=7)": [
+    {
+     "phrase": "journalistic report includes news footage for",
+     "docs": 28
+    },
+    {
+     "phrase": "purposes of commentary criticism and analysis",
+     "docs": 28
+    },
+    {
+     "phrase": "footage for purposes of commentary criticism",
+     "docs": 28
+    },
+    {
+     "phrase": "channel earns a small affiliate commission",
+     "docs": 28
+    },
+    {
+     "phrase": "report includes news footage for purposes",
+     "docs": 28
+    },
+    {
+     "phrase": "need music get epidemic sound everything",
+     "docs": 28
+    },
+    {
+     "phrase": "small affiliate commission from the site",
+     "docs": 28
+    },
+    {
+     "phrase": "music get epidemic sound everything used",
+     "docs": 28
+    },
+    {
+     "phrase": "for purposes of commentary criticism and",
+     "docs": 28
+    },
+    {
+     "phrase": "news footage for purposes of commentary",
+     "docs": 28
+    },
+    {
+     "phrase": "earns a small affiliate commission from",
+     "docs": 28
+    },
+    {
+     "phrase": "epidemic sound everything used to make",
+     "docs": 28
+    },
+    {
+     "phrase": "a small affiliate commission from the",
+     "docs": 28
+    },
+    {
+     "phrase": "includes news footage for purposes of",
+     "docs": 28
+    },
+    {
+     "phrase": "get epidemic sound everything used to",
+     "docs": 28
+    },
+    {
+     "phrase": "my channel earns a small affiliate",
+     "docs": 28
+    },
+    {
+     "phrase": "sound everything used to make this",
+     "docs": 28
+    },
+    {
+     "phrase": "everything used to make this video",
+     "docs": 28
+    },
+    {
+     "phrase": "purchase from any link above my",
+     "docs": 28
+    },
+    {
+     "phrase": "any link above my channel earns",
+     "docs": 28
+    },
+    {
+     "phrase": "above my channel earns a small",
+     "docs": 28
+    },
+    {
+     "phrase": "a purchase from any link above",
+     "docs": 28
+    },
+    {
+     "phrase": "from any link above my channel",
+     "docs": 28
+    },
+    {
+     "phrase": "link above my channel earns a",
+     "docs": 28
+    },
+    {
+     "phrase": "make a purchase from any link",
+     "docs": 28
+    },
+    {
+     "phrase": "you make a purchase from any",
+     "docs": 28
+    },
+    {
+     "phrase": "news if you make a purchase",
+     "docs": 28
+    },
+    {
+     "phrase": "if you make a purchase from",
+     "docs": 28
+    },
+    {
+     "phrase": "great news if you make a",
+     "docs": 28
+    },
+    {
+     "phrase": "camera mic lens",
+     "docs": 28
+    },
+    {
+     "phrase": "this video camera mic lens great",
+     "docs": 19
+    },
+    {
+     "phrase": "video camera mic lens great news",
+     "docs": 19
+    },
+    {
+     "phrase": "make this video camera mic lens",
+     "docs": 19
+    },
+    {
+     "phrase": "used to make this video camera",
+     "docs": 19
+    },
+    {
+     "phrase": "camera mic lens great news if",
+     "docs": 19
+    },
+    {
+     "phrase": "to make this video camera mic",
+     "docs": 19
+    },
+    {
+     "phrase": "lens great news if you make",
+     "docs": 19
+    },
+    {
+     "phrase": "mic lens great news if you",
+     "docs": 19
+    },
+    {
+     "phrase": "commentary criticism and analysis need music",
+     "docs": 18
+    },
+    {
+     "phrase": "of commentary criticism and analysis need",
+     "docs": 18
+    }
+   ],
+   ">=50% (docs>=14)": [
+    {
+     "phrase": "journalistic report includes news footage for",
+     "docs": 28
+    },
+    {
+     "phrase": "purposes of commentary criticism and analysis",
+     "docs": 28
+    },
+    {
+     "phrase": "footage for purposes of commentary criticism",
+     "docs": 28
+    },
+    {
+     "phrase": "channel earns a small affiliate commission",
+     "docs": 28
+    },
+    {
+     "phrase": "report includes news footage for purposes",
+     "docs": 28
+    },
+    {
+     "phrase": "need music get epidemic sound everything",
+     "docs": 28
+    },
+    {
+     "phrase": "small affiliate commission from the site",
+     "docs": 28
+    },
+    {
+     "phrase": "music get epidemic sound everything used",
+     "docs": 28
+    },
+    {
+     "phrase": "for purposes of commentary criticism and",
+     "docs": 28
+    },
+    {
+     "phrase": "news footage for purposes of commentary",
+     "docs": 28
+    },
+    {
+     "phrase": "earns a small affiliate commission from",
+     "docs": 28
+    },
+    {
+     "phrase": "epidemic sound everything used to make",
+     "docs": 28
+    },
+    {
+     "phrase": "a small affiliate commission from the",
+     "docs": 28
+    },
+    {
+     "phrase": "includes news footage for purposes of",
+     "docs": 28
+    },
+    {
+     "phrase": "get epidemic sound everything used to",
+     "docs": 28
+    },
+    {
+     "phrase": "my channel earns a small affiliate",
+     "docs": 28
+    },
+    {
+     "phrase": "sound everything used to make this",
+     "docs": 28
+    },
+    {
+     "phrase": "everything used to make this video",
+     "docs": 28
+    },
+    {
+     "phrase": "purchase from any link above my",
+     "docs": 28
+    },
+    {
+     "phrase": "any link above my channel earns",
+     "docs": 28
+    },
+    {
+     "phrase": "above my channel earns a small",
+     "docs": 28
+    },
+    {
+     "phrase": "a purchase from any link above",
+     "docs": 28
+    },
+    {
+     "phrase": "from any link above my channel",
+     "docs": 28
+    },
+    {
+     "phrase": "link above my channel earns a",
+     "docs": 28
+    },
+    {
+     "phrase": "make a purchase from any link",
+     "docs": 28
+    },
+    {
+     "phrase": "you make a purchase from any",
+     "docs": 28
+    },
+    {
+     "phrase": "news if you make a purchase",
+     "docs": 28
+    },
+    {
+     "phrase": "if you make a purchase from",
+     "docs": 28
+    },
+    {
+     "phrase": "great news if you make a",
+     "docs": 28
+    },
+    {
+     "phrase": "camera mic lens",
+     "docs": 28
+    },
+    {
+     "phrase": "this video camera mic lens great",
+     "docs": 19
+    },
+    {
+     "phrase": "video camera mic lens great news",
+     "docs": 19
+    },
+    {
+     "phrase": "make this video camera mic lens",
+     "docs": 19
+    },
+    {
+     "phrase": "used to make this video camera",
+     "docs": 19
+    },
+    {
+     "phrase": "camera mic lens great news if",
+     "docs": 19
+    },
+    {
+     "phrase": "to make this video camera mic",
+     "docs": 19
+    },
+    {
+     "phrase": "lens great news if you make",
+     "docs": 19
+    },
+    {
+     "phrase": "mic lens great news if you",
+     "docs": 19
+    },
+    {
+     "phrase": "commentary criticism and analysis need music",
+     "docs": 18
+    },
+    {
+     "phrase": "of commentary criticism and analysis need",
+     "docs": 18
+    }
+   ],
+   ">=75% (docs>=21)": [
+    {
+     "phrase": "journalistic report includes news footage for",
+     "docs": 28
+    },
+    {
+     "phrase": "purposes of commentary criticism and analysis",
+     "docs": 28
+    },
+    {
+     "phrase": "footage for purposes of commentary criticism",
+     "docs": 28
+    },
+    {
+     "phrase": "channel earns a small affiliate commission",
+     "docs": 28
+    },
+    {
+     "phrase": "report includes news footage for purposes",
+     "docs": 28
+    },
+    {
+     "phrase": "need music get epidemic sound everything",
+     "docs": 28
+    },
+    {
+     "phrase": "small affiliate commission from the site",
+     "docs": 28
+    },
+    {
+     "phrase": "music get epidemic sound everything used",
+     "docs": 28
+    },
+    {
+     "phrase": "for purposes of commentary criticism and",
+     "docs": 28
+    },
+    {
+     "phrase": "news footage for purposes of commentary",
+     "docs": 28
+    },
+    {
+     "phrase": "earns a small affiliate commission from",
+     "docs": 28
+    },
+    {
+     "phrase": "epidemic sound everything used to make",
+     "docs": 28
+    },
+    {
+     "phrase": "a small affiliate commission from the",
+     "docs": 28
+    },
+    {
+     "phrase": "includes news footage for purposes of",
+     "docs": 28
+    },
+    {
+     "phrase": "get epidemic sound everything used to",
+     "docs": 28
+    },
+    {
+     "phrase": "my channel earns a small affiliate",
+     "docs": 28
+    },
+    {
+     "phrase": "sound everything used to make this",
+     "docs": 28
+    },
+    {
+     "phrase": "everything used to make this video",
+     "docs": 28
+    },
+    {
+     "phrase": "purchase from any link above my",
+     "docs": 28
+    },
+    {
+     "phrase": "any link above my channel earns",
+     "docs": 28
+    },
+    {
+     "phrase": "above my channel earns a small",
+     "docs": 28
+    },
+    {
+     "phrase": "a purchase from any link above",
+     "docs": 28
+    },
+    {
+     "phrase": "from any link above my channel",
+     "docs": 28
+    },
+    {
+     "phrase": "link above my channel earns a",
+     "docs": 28
+    },
+    {
+     "phrase": "make a purchase from any link",
+     "docs": 28
+    },
+    {
+     "phrase": "you make a purchase from any",
+     "docs": 28
+    },
+    {
+     "phrase": "news if you make a purchase",
+     "docs": 28
+    },
+    {
+     "phrase": "if you make a purchase from",
+     "docs": 28
+    },
+    {
+     "phrase": "great news if you make a",
+     "docs": 28
+    },
+    {
+     "phrase": "camera mic lens",
+     "docs": 28
+    }
+   ]
+  },
+  "slot_skeleton": {
+   ">=50%": [],
+   ">=75%": []
+  }
+ },
+ "comparison_recent_nonendof": {
+  "label": "recent non-END-OF 28",
+  "n_records": 28,
+  "n_grabbed": 28,
+  "failed": [],
+  "empty_descriptions": [],
+  "desc_chars": {
+   "min": 505,
+   "median": 584.0,
+   "max": 1286
+  },
+  "desc_words_normalized": {
+   "min": 59,
+   "median": 74.0,
+   "max": 179,
+   "mean": 80.5
+  },
+  "body_words_normalized": {
+   "min": 12,
+   "median": 24.0,
+   "max": 46,
+   "mean": 26.1
+  },
+  "total_tokens": 2253,
+  "unique_tokens": 448,
+  "body_total_tokens": 732,
+  "body_unique_tokens": 364,
+  "top_unigrams_count": [
+   {
+    "word": "a",
+    "count": 79,
+    "docs": 28
+   },
+   {
+    "word": "the",
+    "count": 67,
+    "docs": 28
+   },
+   {
+    "word": "to",
+    "count": 60,
+    "docs": 28
+   },
+   {
+    "word": "news",
+    "count": 58,
+    "docs": 28
+   },
+   {
+    "word": "from",
+    "count": 57,
+    "docs": 28
+   },
+   {
+    "word": "make",
+    "count": 56,
+    "docs": 28
+   },
+   {
+    "word": "and",
+    "count": 55,
+    "docs": 28
+   },
+   {
+    "word": "for",
+    "count": 43,
+    "docs": 28
+   },
+   {
+    "word": "of",
+    "count": 42,
+    "docs": 28
+   },
+   {
+    "word": "this",
+    "count": 35,
+    "docs": 28
+   },
+   {
+    "word": "you",
+    "count": 34,
+    "docs": 28
+   },
+   {
+    "word": "get",
+    "count": 33,
+    "docs": 28
+   },
+   {
+    "word": "if",
+    "count": 33,
+    "docs": 28
+   },
+   {
+    "word": "used",
+    "count": 30,
+    "docs": 28
+   },
+   {
+    "word": "video",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "purchase",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "any",
+    "count": 29,
+    "docs": 28
+   },
+   {
+    "word": "journalistic",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "report",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "includes",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "footage",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "purposes",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "commentary",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "criticism",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "analysis",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "need",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "music",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "epidemic",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "sound",
+    "count": 28,
+    "docs": 28
+   },
+   {
+    "word": "everything",
+    "count": 28,
+    "docs": 28
+   }
+  ],
+  "top_unigrams_df": [
+   {
+    "word": "a",
+    "docs": 28,
+    "count": 79
+   },
+   {
+    "word": "the",
+    "docs": 28,
+    "count": 67
+   },
+   {
+    "word": "to",
+    "docs": 28,
+    "count": 60
+   },
+   {
+    "word": "news",
+    "docs": 28,
+    "count": 58
+   },
+   {
+    "word": "from",
+    "docs": 28,
+    "count": 57
+   },
+   {
+    "word": "make",
+    "docs": 28,
+    "count": 56
+   },
+   {
+    "word": "and",
+    "docs": 28,
+    "count": 55
+   },
+   {
+    "word": "for",
+    "docs": 28,
+    "count": 43
+   },
+   {
+    "word": "of",
+    "docs": 28,
+    "count": 42
+   },
+   {
+    "word": "this",
+    "docs": 28,
+    "count": 35
+   },
+   {
+    "word": "you",
+    "docs": 28,
+    "count": 34
+   },
+   {
+    "word": "if",
+    "docs": 28,
+    "count": 33
+   },
+   {
+    "word": "get",
+    "docs": 28,
+    "count": 33
+   },
+   {
+    "word": "used",
+    "docs": 28,
+    "count": 30
+   },
+   {
+    "word": "video",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "any",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "purchase",
+    "docs": 28,
+    "count": 29
+   },
+   {
+    "word": "commentary",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "music",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "mic",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "channel",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "epidemic",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "report",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "sound",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "criticism",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "need",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "earns",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "above",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "affiliate",
+    "docs": 28,
+    "count": 28
+   },
+   {
+    "word": "site",
+    "docs": 28,
+    "count": 28
+   }
+  ],
+  "top_body_content_words_df": [
+   {
+    "word": "president",
+    "docs": 8,
+    "count": 9
+   },
+   {
+    "word": "trump",
+    "docs": 8,
+    "count": 8
+   },
+   {
+    "word": "new",
+    "docs": 6,
+    "count": 8
+   },
+   {
+    "word": "iran",
+    "docs": 6,
+    "count": 6
+   },
+   {
+    "word": "people",
+    "docs": 6,
+    "count": 6
+   },
+   {
+    "word": "york",
+    "docs": 5,
+    "count": 6
+   },
+   {
+    "word": "<num>",
+    "docs": 5,
+    "count": 6
+   },
+   {
+    "word": "law",
+    "docs": 5,
+    "count": 5
+   },
+   {
+    "word": "who",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "get",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "just",
+    "docs": 4,
+    "count": 4
+   },
+   {
+    "word": "up",
+    "docs": 3,
+    "count": 4
+   },
+   {
+    "word": "order",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "those",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "government",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "seems",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "criminal",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "city",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "subway",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "free",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "system",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "something",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "change",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "there",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "like",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "now",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "because",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "conflict",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "enforcement",
+    "docs": 3,
+    "count": 3
+   },
+   {
+    "word": "all",
+    "docs": 2,
+    "count": 3
+   }
+  ],
+  "ngrams": {
+   "2": [
+    {
+     "phrase": "used to",
+     "docs": 28,
+     "count": 30
+    },
+    {
+     "phrase": "a purchase",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "analysis need",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report",
+     "docs": 28,
+     "count": 28
+    }
+   ],
+   "3": [
+    {
+     "phrase": "a purchase from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "analysis need music",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "and analysis need",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic lens",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "lens great news",
+     "docs": 28,
+     "count": 28
+    }
+   ],
+   "4": [
+    {
+     "phrase": "a purchase from any",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate commission",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel earns",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "analysis need music get",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "and analysis need music",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic lens great",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and analysis need",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything used",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of commentary",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if you",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage for",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes news",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "lens great news if",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "link above my channel",
+     "docs": 28,
+     "count": 28
+    }
+   ]
+  },
+  "body_ngrams": {
+   "3": [
+    {
+     "phrase": "new york city",
+     "docs": 3,
+     "count": 3
+    },
+    {
+     "phrase": "have decided to",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "it looks like",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "new york city's",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "president trump has",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "president trump is",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "russia and china",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "the united states",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "the us blockade",
+     "docs": 2,
+     "count": 2
+    },
+    {
+     "phrase": "<num> <num> a",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> a month",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> fighting falcon",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> it's that",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> million people",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> years status",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a backseat to",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a deadline many",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a get out",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a law and",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a magnet for",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a major immigration",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a major rift",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a massive caravan",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a massive law",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a month for",
+     "docs": 1,
+     "count": 1
+    }
+   ],
+   "4": [
+    {
+     "phrase": "<num> <num> a month",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> a month for",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> fighting falcon has",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> it's that europe",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> million people are",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "<num> years status quo",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a backseat to russia",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a deadline many people",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a get out of",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a law and order",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a magnet for such",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a major immigration enforcement",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a major rift with",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a massive caravan and",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a massive law enforcement",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a month for a",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a new congressional bill",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a panic which is",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a point where those",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a problem with people",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a regular basis now",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a two bedroom apartment",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a us f <num>",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a warning that funding",
+     "docs": 1,
+     "count": 1
+    },
+    {
+     "phrase": "a way that may",
+     "docs": 1,
+     "count": 1
+    }
+   ]
+  },
+  "slot_ngrams": {
+   "3": [
+    {
+     "phrase": "a purchase from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "analysis need music",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "and analysis need",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic lens",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "lens great news",
+     "docs": 28,
+     "count": 28
+    }
+   ],
+   "4": [
+    {
+     "phrase": "a purchase from any",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "a small affiliate commission",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "above my channel earns",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "affiliate commission from the",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "analysis need music get",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "and analysis need music",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "any link above my",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "camera mic lens great",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "channel earns a small",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commentary criticism and analysis",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "commission from the site",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "criticism and analysis need",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "earns a small affiliate",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "epidemic sound everything used",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "everything used to make",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "footage for purposes of",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "for purposes of commentary",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "from any link above",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "get epidemic sound everything",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "great news if you",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "if you make a",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "includes news footage for",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "journalistic report includes news",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "lens great news if",
+     "docs": 28,
+     "count": 28
+    },
+    {
+     "phrase": "link above my channel",
+     "docs": 28,
+     "count": 28
+    }
+   ]
+  },
+  "repeated_lines": [
+   {
+    "line": "[Mic] https://amzn.to/3ptHhz3",
+    "docs": 28
+   },
+   {
+    "line": "[Lens] https://amzn.to/3MZGmmF",
+    "docs": 28
+   },
+   {
+    "line": "Need Music? Get Epidemic Sound: https://www.epidemicsound.com/referral/18oofi",
+    "docs": 28
+   },
+   {
+    "line": "[Camera] https://amzn.to/3VBWywO",
+    "docs": 28
+   },
+   {
+    "line": "Journalistic report. Includes news footage for purposes of commentary, criticism and analysis.",
+    "docs": 28
+   },
+   {
+    "line": "Great news! If you make a purchase from any link above, my channel earns a small affiliate commission from the site.",
+    "docs": 28
+   },
+   {
+    "line": "**Everything used to make this video**",
+    "docs": 28
+   },
+   {
+    "line": "Go visit http://keet.io/CashJordan. Download it free and invite the one person you talk to most.",
+    "docs": 6
+   }
+  ],
+  "hashtags": [],
+  "docs_with_boilerplate": 28,
+  "skeleton": {
+   ">=25% (docs>=7)": [
+    {
+     "phrase": "journalistic report includes news footage for",
+     "docs": 28
+    },
+    {
+     "phrase": "purposes of commentary criticism and analysis",
+     "docs": 28
+    },
+    {
+     "phrase": "commentary criticism and analysis need music",
+     "docs": 28
+    },
+    {
+     "phrase": "footage for purposes of commentary criticism",
+     "docs": 28
+    },
+    {
+     "phrase": "channel earns a small affiliate commission",
+     "docs": 28
+    },
+    {
+     "phrase": "of commentary criticism and analysis need",
+     "docs": 28
+    },
+    {
+     "phrase": "report includes news footage for purposes",
+     "docs": 28
+    },
+    {
+     "phrase": "need music get epidemic sound everything",
+     "docs": 28
+    },
+    {
+     "phrase": "small affiliate commission from the site",
+     "docs": 28
+    },
+    {
+     "phrase": "music get epidemic sound everything used",
+     "docs": 28
+    },
+    {
+     "phrase": "for purposes of commentary criticism and",
+     "docs": 28
+    },
+    {
+     "phrase": "earns a small affiliate commission from",
+     "docs": 28
+    },
+    {
+     "phrase": "news footage for purposes of commentary",
+     "docs": 28
+    },
+    {
+     "phrase": "epidemic sound everything used to make",
+     "docs": 28
+    },
+    {
+     "phrase": "analysis need music get epidemic sound",
+     "docs": 28
+    },
+    {
+     "phrase": "a small affiliate commission from the",
+     "docs": 28
+    },
+    {
+     "phrase": "includes news footage for purposes of",
+     "docs": 28
+    },
+    {
+     "phrase": "criticism and analysis need music get",
+     "docs": 28
+    },
+    {
+     "phrase": "get epidemic sound everything used to",
+     "docs": 28
+    },
+    {
+     "phrase": "and analysis need music get epidemic",
+     "docs": 28
+    },
+    {
+     "phrase": "my channel earns a small affiliate",
+     "docs": 28
+    },
+    {
+     "phrase": "sound everything used to make this",
+     "docs": 28
+    },
+    {
+     "phrase": "everything used to make this video",
+     "docs": 28
+    },
+    {
+     "phrase": "this video camera mic lens great",
+     "docs": 28
+    },
+    {
+     "phrase": "video camera mic lens great news",
+     "docs": 28
+    },
+    {
+     "phrase": "purchase from any link above my",
+     "docs": 28
+    },
+    {
+     "phrase": "make this video camera mic lens",
+     "docs": 28
+    },
+    {
+     "phrase": "any link above my channel earns",
+     "docs": 28
+    },
+    {
+     "phrase": "above my channel earns a small",
+     "docs": 28
+    },
+    {
+     "phrase": "a purchase from any link above",
+     "docs": 28
+    },
+    {
+     "phrase": "used to make this video camera",
+     "docs": 28
+    },
+    {
+     "phrase": "from any link above my channel",
+     "docs": 28
+    },
+    {
+     "phrase": "camera mic lens great news if",
+     "docs": 28
+    },
+    {
+     "phrase": "link above my channel earns a",
+     "docs": 28
+    },
+    {
+     "phrase": "make a purchase from any link",
+     "docs": 28
+    },
+    {
+     "phrase": "to make this video camera mic",
+     "docs": 28
+    },
+    {
+     "phrase": "you make a purchase from any",
+     "docs": 28
+    },
+    {
+     "phrase": "news if you make a purchase",
+     "docs": 28
+    },
+    {
+     "phrase": "lens great news if you make",
+     "docs": 28
+    },
+    {
+     "phrase": "if you make a purchase from",
+     "docs": 28
+    }
+   ],
+   ">=50% (docs>=14)": [
+    {
+     "phrase": "journalistic report includes news footage for",
+     "docs": 28
+    },
+    {
+     "phrase": "purposes of commentary criticism and analysis",
+     "docs": 28
+    },
+    {
+     "phrase": "commentary criticism and analysis need music",
+     "docs": 28
+    },
+    {
+     "phrase": "footage for purposes of commentary criticism",
+     "docs": 28
+    },
+    {
+     "phrase": "channel earns a small affiliate commission",
+     "docs": 28
+    },
+    {
+     "phrase": "of commentary criticism and analysis need",
+     "docs": 28
+    },
+    {
+     "phrase": "report includes news footage for purposes",
+     "docs": 28
+    },
+    {
+     "phrase": "need music get epidemic sound everything",
+     "docs": 28
+    },
+    {
+     "phrase": "small affiliate commission from the site",
+     "docs": 28
+    },
+    {
+     "phrase": "music get epidemic sound everything used",
+     "docs": 28
+    },
+    {
+     "phrase": "for purposes of commentary criticism and",
+     "docs": 28
+    },
+    {
+     "phrase": "earns a small affiliate commission from",
+     "docs": 28
+    },
+    {
+     "phrase": "news footage for purposes of commentary",
+     "docs": 28
+    },
+    {
+     "phrase": "epidemic sound everything used to make",
+     "docs": 28
+    },
+    {
+     "phrase": "analysis need music get epidemic sound",
+     "docs": 28
+    },
+    {
+     "phrase": "a small affiliate commission from the",
+     "docs": 28
+    },
+    {
+     "phrase": "includes news footage for purposes of",
+     "docs": 28
+    },
+    {
+     "phrase": "criticism and analysis need music get",
+     "docs": 28
+    },
+    {
+     "phrase": "get epidemic sound everything used to",
+     "docs": 28
+    },
+    {
+     "phrase": "and analysis need music get epidemic",
+     "docs": 28
+    },
+    {
+     "phrase": "my channel earns a small affiliate",
+     "docs": 28
+    },
+    {
+     "phrase": "sound everything used to make this",
+     "docs": 28
+    },
+    {
+     "phrase": "everything used to make this video",
+     "docs": 28
+    },
+    {
+     "phrase": "this video camera mic lens great",
+     "docs": 28
+    },
+    {
+     "phrase": "video camera mic lens great news",
+     "docs": 28
+    },
+    {
+     "phrase": "purchase from any link above my",
+     "docs": 28
+    },
+    {
+     "phrase": "make this video camera mic lens",
+     "docs": 28
+    },
+    {
+     "phrase": "any link above my channel earns",
+     "docs": 28
+    },
+    {
+     "phrase": "above my channel earns a small",
+     "docs": 28
+    },
+    {
+     "phrase": "a purchase from any link above",
+     "docs": 28
+    },
+    {
+     "phrase": "used to make this video camera",
+     "docs": 28
+    },
+    {
+     "phrase": "from any link above my channel",
+     "docs": 28
+    },
+    {
+     "phrase": "camera mic lens great news if",
+     "docs": 28
+    },
+    {
+     "phrase": "link above my channel earns a",
+     "docs": 28
+    },
+    {
+     "phrase": "make a purchase from any link",
+     "docs": 28
+    },
+    {
+     "phrase": "to make this video camera mic",
+     "docs": 28
+    },
+    {
+     "phrase": "you make a purchase from any",
+     "docs": 28
+    },
+    {
+     "phrase": "news if you make a purchase",
+     "docs": 28
+    },
+    {
+     "phrase": "lens great news if you make",
+     "docs": 28
+    },
+    {
+     "phrase": "if you make a purchase from",
+     "docs": 28
+    }
+   ],
+   ">=75% (docs>=21)": [
+    {
+     "phrase": "journalistic report includes news footage for",
+     "docs": 28
+    },
+    {
+     "phrase": "purposes of commentary criticism and analysis",
+     "docs": 28
+    },
+    {
+     "phrase": "commentary criticism and analysis need music",
+     "docs": 28
+    },
+    {
+     "phrase": "footage for purposes of commentary criticism",
+     "docs": 28
+    },
+    {
+     "phrase": "channel earns a small affiliate commission",
+     "docs": 28
+    },
+    {
+     "phrase": "of commentary criticism and analysis need",
+     "docs": 28
+    },
+    {
+     "phrase": "report includes news footage for purposes",
+     "docs": 28
+    },
+    {
+     "phrase": "need music get epidemic sound everything",
+     "docs": 28
+    },
+    {
+     "phrase": "small affiliate commission from the site",
+     "docs": 28
+    },
+    {
+     "phrase": "music get epidemic sound everything used",
+     "docs": 28
+    },
+    {
+     "phrase": "for purposes of commentary criticism and",
+     "docs": 28
+    },
+    {
+     "phrase": "earns a small affiliate commission from",
+     "docs": 28
+    },
+    {
+     "phrase": "news footage for purposes of commentary",
+     "docs": 28
+    },
+    {
+     "phrase": "epidemic sound everything used to make",
+     "docs": 28
+    },
+    {
+     "phrase": "analysis need music get epidemic sound",
+     "docs": 28
+    },
+    {
+     "phrase": "a small affiliate commission from the",
+     "docs": 28
+    },
+    {
+     "phrase": "includes news footage for purposes of",
+     "docs": 28
+    },
+    {
+     "phrase": "criticism and analysis need music get",
+     "docs": 28
+    },
+    {
+     "phrase": "get epidemic sound everything used to",
+     "docs": 28
+    },
+    {
+     "phrase": "and analysis need music get epidemic",
+     "docs": 28
+    },
+    {
+     "phrase": "my channel earns a small affiliate",
+     "docs": 28
+    },
+    {
+     "phrase": "sound everything used to make this",
+     "docs": 28
+    },
+    {
+     "phrase": "everything used to make this video",
+     "docs": 28
+    },
+    {
+     "phrase": "this video camera mic lens great",
+     "docs": 28
+    },
+    {
+     "phrase": "video camera mic lens great news",
+     "docs": 28
+    },
+    {
+     "phrase": "purchase from any link above my",
+     "docs": 28
+    },
+    {
+     "phrase": "make this video camera mic lens",
+     "docs": 28
+    },
+    {
+     "phrase": "any link above my channel earns",
+     "docs": 28
+    },
+    {
+     "phrase": "above my channel earns a small",
+     "docs": 28
+    },
+    {
+     "phrase": "a purchase from any link above",
+     "docs": 28
+    },
+    {
+     "phrase": "used to make this video camera",
+     "docs": 28
+    },
+    {
+     "phrase": "from any link above my channel",
+     "docs": 28
+    },
+    {
+     "phrase": "camera mic lens great news if",
+     "docs": 28
+    },
+    {
+     "phrase": "link above my channel earns a",
+     "docs": 28
+    },
+    {
+     "phrase": "make a purchase from any link",
+     "docs": 28
+    },
+    {
+     "phrase": "to make this video camera mic",
+     "docs": 28
+    },
+    {
+     "phrase": "you make a purchase from any",
+     "docs": 28
+    },
+    {
+     "phrase": "news if you make a purchase",
+     "docs": 28
+    },
+    {
+     "phrase": "lens great news if you make",
+     "docs": 28
+    },
+    {
+     "phrase": "if you make a purchase from",
+     "docs": 28
+    }
+   ]
+  },
+  "slot_skeleton": {
+   ">=50%": [],
+   ">=75%": []
+  }
+ },
+ "targets": {
+  "CUBA": 2,
+  "IRAN": 13,
+  "HAITI": 3,
+  "MEXICO": 7,
+  "MICROSOFT": 1,
+  "CALIFORNIA": 2
+ },
+ "per_target": {
+  "IRAN": {
+   "n": 13,
+   "body_words_median": 28,
+   "top_content_df": [
+    {
+     "word": "iran",
+     "docs": 9
+    },
+    {
+     "word": "president",
+     "docs": 7
+    },
+    {
+     "word": "trump",
+     "docs": 4
+    },
+    {
+     "word": "conflict",
+     "docs": 4
+    },
+    {
+     "word": "which",
+     "docs": 3
+    },
+    {
+     "word": "blockade",
+     "docs": 3
+    },
+    {
+     "word": "deal",
+     "docs": 3
+    },
+    {
+     "word": "iran's",
+     "docs": 3
+    },
+    {
+     "word": "middle",
+     "docs": 3
+    },
+    {
+     "word": "east",
+     "docs": 3
+    },
+    {
+     "word": "operation",
+     "docs": 2
+    },
+    {
+     "word": "completely",
+     "docs": 2
+    },
+    {
+     "word": "hormuz",
+     "docs": 2
+    },
+    {
+     "word": "country",
+     "docs": 2
+    },
+    {
+     "word": "world",
+     "docs": 2
+    }
+   ]
+  },
+  "MEXICO": {
+   "n": 7,
+   "body_words_median": 29,
+   "top_content_df": [
+    {
+     "word": "cartels",
+     "docs": 3
+    },
+    {
+     "word": "trump",
+     "docs": 3
+    },
+    {
+     "word": "border",
+     "docs": 3
+    },
+    {
+     "word": "mexican",
+     "docs": 3
+    },
+    {
+     "word": "mexico's",
+     "docs": 2
+    },
+    {
+     "word": "united",
+     "docs": 2
+    },
+    {
+     "word": "states",
+     "docs": 2
+    },
+    {
+     "word": "military",
+     "docs": 2
+    },
+    {
+     "word": "mexico",
+     "docs": 2
+    },
+    {
+     "word": "administration",
+     "docs": 2
+    },
+    {
+     "word": "president",
+     "docs": 2
+    },
+    {
+     "word": "wishing",
+     "docs": 2
+    },
+    {
+     "word": "recent",
+     "docs": 2
+    },
+    {
+     "word": "those",
+     "docs": 2
+    },
+    {
+     "word": "country",
+     "docs": 2
+    }
+   ]
+  },
+  "HAITI": {
+   "n": 3,
+   "body_words_median": 41,
+   "top_content_df": [
+    {
+     "word": "haiti",
+     "docs": 3
+    },
+    {
+     "word": "military",
+     "docs": 2
+    },
+    {
+     "word": "el",
+     "docs": 2
+    },
+    {
+     "word": "people",
+     "docs": 2
+    },
+    {
+     "word": "time",
+     "docs": 1
+    },
+    {
+     "word": "intervention",
+     "docs": 1
+    },
+    {
+     "word": "escalated",
+     "docs": 1
+    },
+    {
+     "word": "way",
+     "docs": 1
+    },
+    {
+     "word": "salvador's",
+     "docs": 1
+    },
+    {
+     "word": "just",
+     "docs": 1
+    },
+    {
+     "word": "expected",
+     "docs": 1
+    },
+    {
+     "word": "nobody",
+     "docs": 1
+    },
+    {
+     "word": "units",
+     "docs": 1
+    },
+    {
+     "word": "command",
+     "docs": 1
+    },
+    {
+     "word": "unsustainable",
+     "docs": 1
+    }
+   ]
+  }
+ }
+}
