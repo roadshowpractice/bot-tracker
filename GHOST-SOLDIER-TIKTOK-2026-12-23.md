@@ -31,7 +31,7 @@ because it isn’t Wyoming. It’s Romania.
   upload is **not** hash-verified. Failed download ≠ finding; workup is from
   Justin’s uploaded file. No login, no engagement.
 - Method: ffmpeg scene score >0.35 → 42 cut points; flash segments <0.25s
-  merged → **40 canvas segments**. Helper: `make_scene_canvas.py`;
+  merged → **40 canvas segments**. Helper: `make_ghost_soldier_tiktok_canvas.py`;
   cuts in `scene-cuts.json`. Audio present (mean −24.7 dB); no local Whisper
   in this environment, so no speech transcript is claimed — overlay text
   below is read visually from frames. Psalm 23 fragments are the trailer’s
