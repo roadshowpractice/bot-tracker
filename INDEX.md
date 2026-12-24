@@ -36,3 +36,6 @@
 
 ## Boner scrape Dec 24, 2026
 - [BONER-DEC24-SCRAPE-DEC23-ENCHILADA-2026-12-24.md](BONER-DEC24-SCRAPE-DEC23-ENCHILADA-2026-12-24.md) — no post dated 2026-12-24 PT as of 11:02 PT re-check (IG logged-out grid + FB 21-post scrape); newest DhTm6oXIJ78 (2026-12-23 13:40 PT) whole enchilada: 33.7s, 11 turns (turn = pipeline segment, not proven speaker change), 23 words, scenes 1 th0.40 / 7 th0.20. Card BONER-DEC23-ENCHILADA-CARD-2026-12-24.png.
+
+## Boner belong-here reel Dec 24, 2026
+- [BONER-BELONG-HERE-ENCHILADA-2026-12-24.md](BONER-BELONG-HERE-ENCHILADA-2026-12-24.md) — FB reel 1141091302283505 Dec 23 13:04 PT, assembled fundraising re-upload (not native share), 45.8s/49 cues/scenes 1 th0.40, 10 th0.20; film Miguel (8) visuals vs Buchanan five-year-old narration conflation; canvas BONER-BELONG-HERE-CANVAS-2026-12-24.png, card BONER-BELONG-HERE-CARD-2026-12-24.png.
