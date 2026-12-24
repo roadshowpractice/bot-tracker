@@ -1,0 +1,241 @@
+{
+ "video": "facebook__1141091302283505",
+ "duration_sec": 45.788,
+ "speech_sec": [
+  0,
+  41.1
+ ],
+ "visual_cut_sec": 24.77,
+ "method": "3s non-overlapping pieces, 3s midpoint clips, WeSpeaker ResNet34 256-dim, agglomerative cosine th=0.55",
+ "clips": 14,
+ "threshold": 0.55,
+ "cluster_sizes": [
+  14
+ ],
+ "clusters": {
+  "voice_01": {
+   "clips": 14,
+   "share_pct": 100.0,
+   "midpoints_sec": [
+    1.5,
+    4.5,
+    7.5,
+    10.5,
+    13.5,
+    16.5,
+    19.5,
+    22.5,
+    25.5,
+    28.5,
+    31.5,
+    34.5,
+    37.5,
+    40.05
+   ],
+   "layers": {
+    "film_narration": 8,
+    "transition": 1,
+    "talking_head": 5
+   },
+   "cohesion_mean_cosine_to_centroid": 0.754,
+   "pairwise_cosine": {
+    "mean": 0.535,
+    "min": 0.305,
+    "max": 0.717,
+    "pairs": 91
+   },
+   "pitch_median_hz": 187.4,
+   "pitch_clip_medians_hz": [
+    164.5,
+    149.9,
+    160.2,
+    143.2,
+    192.8,
+    210.8,
+    187.6,
+    188.9,
+    187.1,
+    224.4,
+    233.0,
+    174.8,
+    189.5,
+    164.9
+   ]
+  }
+ },
+ "cluster_centroid_cosines": {},
+ "layers": {
+  "film_narration": {
+   "clips": 8,
+   "share_pct": 57.1,
+   "midpoints_sec": [
+    1.5,
+    4.5,
+    7.5,
+    10.5,
+    13.5,
+    16.5,
+    19.5,
+    22.5
+   ],
+   "layers": {
+    "film_narration": 8
+   },
+   "cohesion_mean_cosine_to_centroid": 0.766,
+   "pairwise_cosine": {
+    "mean": 0.527,
+    "min": 0.367,
+    "max": 0.628,
+    "pairs": 28
+   },
+   "pitch_median_hz": 176.0,
+   "pitch_clip_medians_hz": [
+    164.5,
+    149.9,
+    160.2,
+    143.2,
+    192.8,
+    210.8,
+    187.6,
+    188.9
+   ]
+  },
+  "transition": {
+   "clips": 1,
+   "share_pct": 7.1,
+   "midpoints_sec": [
+    25.5
+   ],
+   "layers": {
+    "transition": 1
+   },
+   "cohesion_mean_cosine_to_centroid": 1.0,
+   "pairwise_cosine": null,
+   "pitch_median_hz": 187.1,
+   "pitch_clip_medians_hz": [
+    187.1
+   ]
+  },
+  "talking_head": {
+   "clips": 5,
+   "share_pct": 35.7,
+   "midpoints_sec": [
+    28.5,
+    31.5,
+    34.5,
+    37.5,
+    40.05
+   ],
+   "layers": {
+    "talking_head": 5
+   },
+   "cohesion_mean_cosine_to_centroid": 0.789,
+   "pairwise_cosine": {
+    "mean": 0.529,
+    "min": 0.375,
+    "max": 0.688,
+    "pairs": 10
+   },
+   "pitch_median_hz": 189.5,
+   "pitch_clip_medians_hz": [
+    224.4,
+    233.0,
+    174.8,
+    189.5,
+    164.9
+   ]
+  }
+ },
+ "layer_centroid_cosines": {
+  "film_narration vs transition": 0.781,
+  "film_narration vs talking_head": 0.869,
+  "talking_head vs transition": 0.708
+ },
+ "clip_table": [
+  {
+   "midpoint": 1.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 164.5
+  },
+  {
+   "midpoint": 4.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 149.9
+  },
+  {
+   "midpoint": 7.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 160.2
+  },
+  {
+   "midpoint": 10.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 143.2
+  },
+  {
+   "midpoint": 13.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 192.8
+  },
+  {
+   "midpoint": 16.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 210.8
+  },
+  {
+   "midpoint": 19.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 187.6
+  },
+  {
+   "midpoint": 22.5,
+   "layer": "film_narration",
+   "voice": "voice_01",
+   "pitch_hz": 188.9
+  },
+  {
+   "midpoint": 25.5,
+   "layer": "transition",
+   "voice": "voice_01",
+   "pitch_hz": 187.1
+  },
+  {
+   "midpoint": 28.5,
+   "layer": "talking_head",
+   "voice": "voice_01",
+   "pitch_hz": 224.4
+  },
+  {
+   "midpoint": 31.5,
+   "layer": "talking_head",
+   "voice": "voice_01",
+   "pitch_hz": 233.0
+  },
+  {
+   "midpoint": 34.5,
+   "layer": "talking_head",
+   "voice": "voice_01",
+   "pitch_hz": 174.8
+  },
+  {
+   "midpoint": 37.5,
+   "layer": "talking_head",
+   "voice": "voice_01",
+   "pitch_hz": 189.5
+  },
+  {
+   "midpoint": 40.05,
+   "layer": "talking_head",
+   "voice": "voice_01",
+   "pitch_hz": 164.9
+  }
+ ],
+ "definitions": "turn=SRT cue/pipeline segment, not proven speaker change; cohesion=mean cosine clip->own centroid; embeddings Pearl only"
+}
