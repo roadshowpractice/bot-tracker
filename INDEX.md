@@ -33,3 +33,6 @@
 - daystromjohn-wq membership visibility: may still show private;
   tracked task for later, Ziggy to do it if a route opens.
 - Move December pages under roadshowpractice one at a time.
+
+## Boner scrape Dec 24, 2026
+- [BONER-DEC24-SCRAPE-DEC23-ENCHILADA-2026-12-24.md](BONER-DEC24-SCRAPE-DEC23-ENCHILADA-2026-12-24.md) — no post dated 2026-12-24 PT as of 11:02 PT re-check (IG logged-out grid + FB 21-post scrape); newest DhTm6oXIJ78 (2026-12-23 13:40 PT) whole enchilada: 33.7s, 11 turns (turn = pipeline segment, not proven speaker change), 23 words, scenes 1 th0.40 / 7 th0.20. Card BONER-DEC23-ENCHILADA-CARD-2026-12-24.png.
